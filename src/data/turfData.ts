@@ -1,0 +1,70 @@
+export const turfData = {
+  id: '1',
+  name: 'Xciteplay Club',
+  verified: true,
+  rating: 4.5,
+  totalRatings: 15,
+  address: '516/A, Katol Rd, KT Nagar, Nagpur, Maharashtra 440013',
+  about:
+    'Xciteplay Club is the perfect spot for football and cricket lovers to bring their game. We offer top-notch facilities with well-maintained turfs, night lighting, parking, and refreshments. Whether you are planning a friendly match or a competitive tournament, our venue provides everything you need for an exceptional sports experience.',
+  images: [
+    'https://images.pexels.com/photos/274506/pexels-photo-274506.jpeg',
+    'https://images.pexels.com/photos/209841/pexels-photo-209841.jpeg',
+    'https://images.pexels.com/photos/1171084/pexels-photo-1171084.jpeg',
+    'https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg',
+  ],
+  facilities: [
+    { id: '1', name: 'Parking', icon: 'parking' },
+    { id: '2', name: 'Water', icon: 'water' },
+    { id: '3', name: 'Ball', icon: 'ball' },
+    { id: '4', name: 'Night Light', icon: 'nightlight' },
+  ],
+  sports: [
+    { id: 'football', name: 'Foot Ball', icon: 'football' },
+    { id: 'cricket', name: 'Cricket', icon: 'cricket' },
+    { id: 'pickleball', name: 'Pickle Ball', icon: 'pickleball' },
+  ],
+  offers: [
+    {
+      id: '1',
+      code: 'FIRSTBOOK',
+      title: 'First Booking Offer',
+      description: 'Get a 20% Offer on your first turf booking with Kixar App',
+    },
+  ],
+  reviews: [
+    {
+      id: '1',
+      userName: 'Rahul Sharma',
+      avatar: 'https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg',
+      rating: 5,
+      date: '2 days ago',
+      comment: 'Amazing facility! The turf quality is excellent and the staff is very helpful. Highly recommended for weekend matches.',
+    },
+    {
+      id: '2',
+      userName: 'Priya Patel',
+      avatar: 'https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg',
+      rating: 4,
+      date: '1 week ago',
+      comment: 'Good experience overall. The night lights make it perfect for evening games. Could improve the parking space.',
+    },
+    {
+      id: '3',
+      userName: 'Amit Kumar',
+      avatar: 'https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg',
+      rating: 5,
+      date: '2 weeks ago',
+      comment: 'Best turf in the area! Clean washrooms, good parking, and excellent playing surface. Worth every penny.',
+    },
+  ],
+  timings: {
+    monday: { open: '06:00 PM', close: '07:00 PM' },
+    tuesday: { open: '06:00 PM', close: '07:00 PM' },
+    wednesday: { open: '06:00 PM', close: '07:00 PM' },
+    thursday: { open: '06:00 PM', close: '07:00 PM' },
+    friday: { open: '06:00 PM', close: '07:00 PM' },
+    saturday: { open: '08:00 AM', close: '11:00 PM' },
+    sunday: { open: '08:00 AM', close: '11:00 PM' },
+  },
+};
